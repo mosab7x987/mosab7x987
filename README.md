@@ -21,11 +21,14 @@ course by course, project by project.
 
 ## Security tools
 
-Six open-source, dependency-free Python tools — **482 passing tests** at v1.6.0,
+Nine open-source, dependency-free Python tools — **700 passing tests**,
 HTML / JSON / SARIF reports, honest limits documented in every README.
 
 | Tool | What it does |
 |---|---|
+| [PhishLens](https://github.com/mosab7x987/phishlens) | Arabic+English phishing URL & message analyzer: homographs, brand impersonation, evidence-scored verdicts |
+| [LeakWatch](https://github.com/mosab7x987/leakwatch) | Lookalike-domain generator & brand-exposure watcher: typosquat variants ranked by risk |
+| [LLM Firewall](https://github.com/mosab7x987/llm-firewall) | Prompt-injection / jailbreak detector for Arabic+English, encoded payloads and unicode smuggling |
 | [APEX](https://github.com/mosab7x987/apex) | Offensive platform for bug bounty hunters: recon, vulnerability hunting, attack-chain correlation |
 | [AgentRedTeam](https://github.com/mosab7x987/agentredteam) | Red-team harness for LLM agents: prompt-injection attacks, resilience scoring |
 | [APK Auditor](https://github.com/mosab7x987/apk-auditor) | Android APK auditor: manifest, permissions, exported components, hardcoded secrets, weak crypto |
