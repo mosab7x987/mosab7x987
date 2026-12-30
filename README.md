@@ -10,8 +10,7 @@
 
 ---
 
-I build real security tools and test them hard. No university, no shortcuts:
-schooling ended at the Syrian ninth grade, everything after that is self-built —
+I build real security tools and test them hard. Self-taught, no shortcuts —
 course by course, project by project.
 
 - **Harvard CS50 Cybersecurity** — final project scored **10/10**, official pass
