@@ -13,7 +13,7 @@
 Nobody taught me this in a classroom. I learned it myself, one course and
 one project at a time, and I publish what I build.
 
-- **Harvard CS50 Cybersecurity** — finished it, final project scored **10/10**
+- **Harvard CS50 Cybersecurity**: finished it, final project scored **10/10**
 - **Gray Swan Arena: Winner's Circle, **#740 worldwide** in AI red-teaming
 - **QLink: an Android social app I built from scratch. Encrypted messages,
   voice and video calls, groups, reels, and an AI assistant inside.
