@@ -1,6 +1,6 @@
 <div align="center">
 
-# Mosab Ammar Al Ahmed
+# Mosab Al Ahmed
 
 ### Cybersecurity practitioner · Tool builder · Self-taught
 
